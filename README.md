@@ -172,7 +172,7 @@ Technologies: PHP MySQL HTML CSS JavaScript
 <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
 
-💬 Feel free to connect, collaborate, or discuss software development!
+💬 Feel free to connect, collaborate, or discuss software development with me!
 
 </div>
 
